@@ -1,0 +1,7 @@
+body { font-family: Inter, system-ui, Arial; margin:0; background:#f8f9fb; color:#111; }
+.header { display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:#fff; border-bottom:1px solid #eee; }
+.header nav a { margin-right:10px; text-decoration:none; color:#0077ff; }
+.app { min-height:100vh; }
+.board { background: linear-gradient(180deg,#fff,#f3f6fb); padding:8px; border-radius:8px; box-shadow:0 6px 20px rgba(20,30,80,0.05);}
+button { padding:8px 12px; border-radius:6px; border:1px solid #ddd; background:#fff; cursor:pointer; }
+input { padding:6px 8px; border-radius:6px; border:1px solid #ddd; }
